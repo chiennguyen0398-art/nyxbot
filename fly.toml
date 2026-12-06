@@ -1,0 +1,17 @@
+app = "nyxbot"
+primary_region = "sin"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  MODEL = "cognitivecomputations/dolphin-mistral-24b-venice-edition:free"
+
+[[mounts]]
+  source = "nyx_data"
+  destination = "/app"
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory_mb = 256
